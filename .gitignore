@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Robot Framework output files
+Results/
+log.html
+report.html
+output.xml
+
+# Browser/Driver logs
+geckodriver.log
+selenium-screenshot-*.png

@@ -1,8 +1,19 @@
-# locators.py - Keeps technical addresses separate from code
-URL = "https://www.networksolutions.com/"
+# Browser & Settings
+URL = "https://www.saucedemo.com/"
 BROWSER = "chrome"
+DELAY = "0.2s"
 
-# Web Elements
-DOMAIN_TAB = "xpath=//a[contains(text(),'Domains')]"
-SEARCH_INPUT = "name=domain"
-SUBMIT_BTN = "xpath=//button[@type='submit']"
+# Login Page
+USER_INPUT = "id=user-name"
+PASS_INPUT = "id=password"
+LOGIN_BTN = "id=login-button"
+ERROR_MSG = "xpath=//h3[@data-test='error']"
+
+# Inventory Page
+INVENTORY_CONTAINER = "id=inventory_container"
+ITEM_NAME = "class=inventory_item_name"
+ADD_CART_BTN = "id=add-to-cart-sauce-labs-backpack"
+CART_BADGE = "class=shopping_cart_badge"
+
+# Footer
+FOOTER_AREA = "tag=footer"
