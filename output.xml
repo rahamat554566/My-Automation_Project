@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-01T13:42:00.960799" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\HP\OneDrive\Desktop\Qa_practice\test.robot">
+<test id="s1-t1" name="Complete Web Elements Automation" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T13:42:01.230100" level="INFO">Opening browser 'chrome' to base url 'https://www.networksolutions.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T13:42:01.229796" elapsed="30.301606"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-01T13:42:31.531967" elapsed="0.051174"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5 seconds</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-01T13:42:31.583949" elapsed="0.000719"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-05-01T13:42:47.644368" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-01T13:42:47.644820" level="FAIL">Element 'tag=header' not visible after 15 seconds.</msg>
+<arg>tag=header</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-01T13:42:31.585545" elapsed="16.064361">Element 'tag=header' not visible after 15 seconds.</status>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Header verified.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.650350" elapsed="0.000090"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[contains(text(), 'Domains')]</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.650738" elapsed="0.000076"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[contains(text(), 'Domains')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.651076" elapsed="0.000069"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Clicked Domains tab.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.651382" elapsed="0.000071"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[contains(text(), 'Website')]</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.651677" elapsed="0.000066"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[contains(text(), 'Website')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.651971" elapsed="0.000064"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Verified and clicked Website tab.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.652247" elapsed="0.000064"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<arg>window.scrollTo(0, 1500)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.652539" elapsed="0.000257"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.653059" elapsed="0.000069"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.653361" elapsed="0.000063"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Page scroll complete.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.653635" elapsed="0.000065"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>tag=footer</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.653938" elapsed="0.000062"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<arg>tag=footer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.654218" elapsed="0.000060"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Footer verified.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.654494" elapsed="0.000060"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//button | //a[contains(@class, 'button')]</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.654784" elapsed="0.000063"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath=//footer</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.655064" elapsed="0.000062"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>full_page_verification.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-01T13:42:47.655335" elapsed="0.000057"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T13:42:47.656004" elapsed="2.779781"/>
+</kw>
+<doc>Test case to verify tabs, scrolling, and page elements.</doc>
+<status status="FAIL" start="2026-05-01T13:42:01.229070" elapsed="49.207060">Element 'tag=header' not visible after 15 seconds.</status>
+</test>
+<status status="FAIL" start="2026-05-01T13:42:00.963676" elapsed="49.474530"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="0" fail="1" skip="0">Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
