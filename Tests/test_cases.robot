@@ -7,7 +7,6 @@ Test Teardown   Close Browser
 *** Test Cases ***
 
 Test Case 1: Verify Search After Dismissing Banner
-    [Documentation]    Dismisses the 'No, Thanks' banner and performs a search for Watches.
+    [Documentation]    automate Tatacliq web and performs a search for Watches.
     Search For Product    ${Watch}
-    # This is where the verification belongs
     Verify Search Success    ${Watch}

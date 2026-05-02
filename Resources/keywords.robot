@@ -29,4 +29,4 @@ Verify Search Success
     [Arguments]    ${expected_term}
     [Documentation]    Verifies that the URL and product grid have updated.
     Wait Until Location Contains    ${expected_term}    timeout=15s
-    Wait Until Element Is Visible    ${PRODUCT_RESULT}    timeout=10s
+    Wait Until Element Is Visible    ${PRODUCT_RESULT_text}    timeout=10s
