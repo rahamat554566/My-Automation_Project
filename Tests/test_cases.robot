@@ -1,22 +1,13 @@
 *** Settings ***
-Resource          ../Resources/keywords.robot
-Variables         ../Variables/locators.py
-Test Teardown     Close Browser
+Resource    ../Resources/keywords.robot
+Variables   ../variables/locators.py
+Test Setup      Start Browser Session
+Test Teardown   Close Browser
 
 *** Test Cases ***
 
-Test Case 1: Negative Login Test
-    [Documentation]    Check if the system correctly blocks a locked-out user.
-    Login With Locked User
-    Verify Login Error Message
-
-Test Case 2: Positive Login and Header Check
-    [Documentation]    Verify successful login and UI elements.
-    Open Browser and Login
-    Page Should Contain Element    ${ITEM_NAME}
-
-Test Case 3: Add to Cart and Scroll
-    [Documentation]    Perform a real user flow: Add to cart and then check the footer.
-    Open Browser and Login
-    Perform Shopping Action
-    Scroll To Bottom
+Test Case 1: Verify Search After Dismissing Banner
+    [Documentation]    Dismisses the 'No, Thanks' banner and performs a search for Watches.
+    Search For Product    ${Watch}
+    # This is where the verification belongs
+    Verify Search Success    ${Watch}
